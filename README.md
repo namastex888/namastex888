@@ -56,7 +56,7 @@ Connect your chat apps to your agents: WhatsApp, Telegram, Slack, Discord and mo
 
 **[autopg](https://github.com/automagik-si/autopg)**: PostgreSQL 18 on your own machine, installed with one command and kept running. Real concurrent connections.
 
-**[Workit](https://github.com/automagik-si/workit)**: Google Workspace and Microsoft 365 for agents. An MCP server, a CLI and offline DOCX.
+**[Workit](https://github.com/automagik-si/workit)**: Google Workspace for agents, plus a read-only Microsoft 365 pilot when self-hosted. An MCP server, a CLI and offline DOCX.
 
 The rest of the family lives in [automagik-si](https://github.com/automagik-si). Docs: [docs.automagik.si](https://docs.automagik.si). All of it is part of [we unfold](https://weunfold.ai), the home of the Open Intelligence movement: a future more people can understand, question, and shape. The full map is in the [project deck](https://deck.weunfold.ai).
 
