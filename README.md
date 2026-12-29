@@ -54,13 +54,11 @@ Connect your chat apps to your agents: WhatsApp, Telegram, Slack, Discord and mo
 
 **[LocalFleet](https://github.com/namastex888/localfleet)**: private AI that chats, sees, listens and forecasts, on the computers you already own.
 
-**[mikro](https://github.com/automagik-si/mikro)**: RLM-powered CLI research tool. Prompt externalization, Python REPL, pi/ai LLM client.
+**[autopg](https://github.com/automagik-si/autopg)**: PostgreSQL 18 on your own machine, installed with one command and kept running. Real concurrent connections.
 
-**[autopg](https://github.com/automagik-si/autopg)**: embedded PostgreSQL 18. Zero config, auto-provisioned databases, real concurrent connections.
+**[Workit](https://github.com/automagik-si/workit)**: Google Workspace for agents, plus a read-only Microsoft 365 pilot when self-hosted. An MCP server, a CLI and offline DOCX.
 
-**[Workit](https://github.com/automagik-si/workit)**: Google Workspace CLI for agents. Headless OAuth, Drive sync.
-
-The rest of the family lives in [automagik-si](https://github.com/automagik-si). Docs: [docs.automagik.dev](https://docs.automagik.dev). All of it is part of [we unfold](https://weunfold.ai), the home of the Open Intelligence movement: a future more people can understand, question, and shape. The full map is in the [project deck](https://deck.weunfold.ai).
+The rest of the family lives in [automagik-si](https://github.com/automagik-si). Docs: [docs.automagik.si](https://docs.automagik.si). All of it is part of [we unfold](https://weunfold.ai), the home of the Open Intelligence movement: a future more people can understand, question, and shape. The full map is in the [project deck](https://deck.weunfold.ai).
 
 ## retired
 
@@ -80,7 +78,6 @@ The rest of the family lives in [automagik-si](https://github.com/automagik-si).
 
 ---
 
-<!-- optional personal closer: delete this paragraph if the wording is not right -->
 I spent two years in the mountains, lived in China, Korea and the US, and I still play music and practice yoga and meditation. I got off the bus.
 
 [x.com/ferosa888](https://x.com/ferosa888) · [LinkedIn](https://www.linkedin.com/in/felipecrosa/) · [automagik.si](https://automagik.si) · [namastex.ai](https://namastex.ai) · [weunfold.ai](https://weunfold.ai)
